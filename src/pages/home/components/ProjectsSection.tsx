@@ -88,9 +88,9 @@ export function ProjectsSection({ lang }: ProjectsSectionProps) {
           <p className="text-[11px] font-medium tracking-[0.15em] text-violet-400 uppercase mb-5">
             {c.label}
           </p>
-          <h3 className="text-4xl md:text-[48px] font-light text-white tracking-[0.05em] mb-4">
+          <h2 className="text-4xl md:text-[48px] font-light text-white tracking-[0.05em] mb-4">
             {c.headline}
-          </h3>
+          </h2>
           <p className="text-gray-400 text-base font-normal leading-[1.7] max-w-xl mx-auto">
             {c.subheadline}
           </p>
