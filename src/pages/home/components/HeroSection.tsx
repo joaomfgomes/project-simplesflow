@@ -1,5 +1,3 @@
-import Aurora from './Aurora';
-
 interface HeroSectionProps {
   lang: 'pt' | 'en';
 }
@@ -39,10 +37,10 @@ export function HeroSection({ lang }: HeroSectionProps) {
           {t.line1}
         </h1>
 
-        {/* Line 2 — purple-blue gradient */}
-        <h2 className="text-5xl md:text-7xl font-extralight mb-8 tracking-[0.06em] leading-tight animate-fade-in bg-gradient-to-r from-blue-400 via-purple-400 to-indigo-400 bg-clip-text text-transparent">
+        {/* Line 2 — purple-blue gradient, visual companion to H1 not a section heading */}
+        <p className="text-5xl md:text-7xl font-extralight mb-8 tracking-[0.06em] leading-tight animate-fade-in bg-gradient-to-r from-blue-400 via-purple-400 to-indigo-400 bg-clip-text text-transparent">
           {t.line2}
-        </h2>
+        </p>
 
         {/* Subheadline */}
         <p className="text-lg text-white/60 mb-12 max-w-[560px] mx-auto leading-relaxed font-light">

@@ -52,11 +52,10 @@ export function AboutSection({ lang }: AboutSectionProps) {
           </p>
 
           {/* Headline */}
-          <h2 className="text-4xl md:text-[48px] font-light text-white mb-4 leading-tight tracking-[0.02em]">
-            {c.line1}
-          </h2>
-          <h2 className="text-4xl md:text-[48px] font-light mb-10 leading-tight bg-gradient-to-r from-violet-400 to-purple-400 bg-clip-text text-transparent">
-            {c.line2}
+          <h2 className="text-4xl md:text-[48px] font-light leading-tight tracking-[0.02em] mb-10">
+            <span className="text-white">{c.line1}</span>
+            <br />
+            <span className="bg-gradient-to-r from-violet-400 to-purple-400 bg-clip-text text-transparent">{c.line2}</span>
           </h2>
 
           {/* Description */}
